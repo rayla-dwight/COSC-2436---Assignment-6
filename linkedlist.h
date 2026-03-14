@@ -36,7 +36,7 @@ class LinkedList {
     /***************
     Setters/Mutators
     ***************/
-    bool addNode(int, Data*);
+    bool addNode(int, std::string*);
     bool deleteNode(int);
     void clear();
 
