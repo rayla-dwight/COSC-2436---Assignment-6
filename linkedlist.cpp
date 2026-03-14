@@ -34,3 +34,21 @@ LinkedList::~LinkedList() {
 
     clear();
 }
+
+/****************
+Getters/Accessors
+****************/
+bool getNode(int id, Data* out) {
+    /*******************************************************************
+    Returns a true or false based on the node exists, and either assigns the values in
+    that Node to out by reference or default values if the stack is empty
+
+    @param (Data*) out : a pointer to a Data struct to write the values
+                         of the Data struct at the top of the stack if
+                         successful
+    @return (bool) ok : a success flag true or false if there is a
+                        value at the top of the stack
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+}
