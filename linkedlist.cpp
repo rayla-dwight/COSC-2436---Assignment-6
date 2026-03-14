@@ -50,6 +50,8 @@ bool getNode(int id, Data* out) {
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
+
+    return false;
 }
 
 int getCount() {
@@ -61,6 +63,8 @@ int getCount() {
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
+
+    return 0;
 }
 
 bool exists(int id) {
@@ -72,4 +76,6 @@ bool exists(int id) {
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
+
+    return false;
 }
