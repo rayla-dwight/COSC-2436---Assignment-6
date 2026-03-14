@@ -177,4 +177,6 @@ Data* LinkedList::findInsertLocation(int id) const {
     @exception na : na
     @note checks for nullptr error for special handling in functions
 ******************************************************************/
+
+    return nullptr;
 }
