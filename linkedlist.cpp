@@ -168,12 +168,12 @@ void LinkedList::print(bool reverse) const {
 Helper Methods
 *************/
 
-Data* LinkedList::findInsertLocation(int id) const {
+Node* LinkedList::findInsertLocation(int id) const {
     /*******************************************************************
     Finds the location of where to insert a node. Assists in identifying duplicates
 
     @param (int) id : the id of the node to insert and check for duplicates
-    @return (Data*) : a pointer to the Data struct to insert as a new node
+    @return (Data*) : a pointer to the node to insert at
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
@@ -181,12 +181,26 @@ Data* LinkedList::findInsertLocation(int id) const {
     return nullptr;
 }
 
-Node *LinkedList::findTail() const {
+Node* LinkedList::findTail() const {
     /*******************************************************************
     Finds the tail of the LinkedList
 
     @param na : na
-    @return (Data*) : a pointer to the Data struct at the tail
+    @return (Data*) : a pointer to the node at the tail
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+
+    return nullptr;
+}
+
+Node *LinkedList::createNode(int, std::string *) {
+    /*******************************************************************
+    A helper function for creating new nodes, simplifies addNode method
+
+    @param (int) id : the id to write to the new node
+    @param (Data*) out : a pointer to a string to write to the new node
+    @return (Node*) : A new node to be added to the LinkedList
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
