@@ -43,9 +43,9 @@ bool getNode(int id, Data* out) {
     Returns a true or false based on the node exists, and either assigns the values in
     that Node to out by reference or default values if the stack is empty
 
-    @param (Data*) out : a pointer to a Data struct to write the values
-                         of the Data struct at the top of the stack if
-                         successful
+    @param (int) id : the id of the node to get
+    @param (Data*) out : a pointer to a Data struct to write the values of the
+                         node to if successful otherwise the default values
     @return (bool) ok : a success flag true or false if the passed node id exists
     @exception na : na
     @note checks for nullptr error for special handling in functions
@@ -58,6 +58,17 @@ int getCount() {
 
     @param na : na
     @return (int) count : the number of nodes present
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+}
+
+bool exists(int id) {
+    /*******************************************************************
+    Returns a true or false based on if the node exists.
+
+    @param (int) id : the id of the node to check for
+    @return (bool) ok : a success flag true or false if the passed node exists
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
