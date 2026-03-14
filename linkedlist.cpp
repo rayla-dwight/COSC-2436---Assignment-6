@@ -52,14 +52,12 @@ bool getNode(int id, Data* out) {
     ******************************************************************/
 }
 
-bool getCount() {
+int getCount() {
     /*******************************************************************
-    Returns a true or false based on if the LinkedList has Nodes and counts
-    the number of nodes present.
+    Counts the number of nodes present excluding the head
 
     @param na : na
-    @return (bool) ok : a success flag true or false if the LinkedList has nodes
-                        or not
+    @return (int) count : the number of nodes present
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
