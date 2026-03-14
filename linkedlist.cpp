@@ -7,10 +7,6 @@
 
 #include "linkedlist.h"
 
-/**********
-Constructor
-**********/
-
 LinkedList::LinkedList() {
     /****************************************************************
     Constructor for LinkedList. It accepts no parameters.
@@ -23,4 +19,18 @@ LinkedList::LinkedList() {
     ****************************************************************/
 
     head = nullptr;
+}
+
+LinkedList::~LinkedList() {
+    /****************************************************************
+    Destructor for LinkedList. It calls the clear() function to empty the
+    LinkedList.
+
+    @param na : na
+    @return na : na
+    @exception na : na
+    @note na
+    *****************************************************************/
+
+    clear();
 }
