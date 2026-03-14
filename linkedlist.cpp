@@ -123,3 +123,16 @@ bool LinkedList::addNode(int id, Data* data) {
 
     return false;
 }
+
+bool LinkedList::deleteNode(int id) {
+    /*******************************************************************
+    Deletes a node if it exists in the LinkedList
+
+    @param (int) id : the id of the node to delete
+    @return (bool) ok : a success flag true or false if the operation was successful
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+
+    return false;
+}
