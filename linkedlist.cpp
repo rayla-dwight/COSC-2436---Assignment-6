@@ -176,7 +176,20 @@ Data* LinkedList::findInsertLocation(int id) const {
     @return (Data*) : a pointer to the Data struct to insert as a new node
     @exception na : na
     @note checks for nullptr error for special handling in functions
-******************************************************************/
+    ******************************************************************/
+
+    return nullptr;
+}
+
+Node *LinkedList::findTail() const {
+    /*******************************************************************
+    Finds the tail of the LinkedList
+
+    @param na : na
+    @return (Data*) : a pointer to the Data struct at the tail
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
 
     return nullptr;
 }
