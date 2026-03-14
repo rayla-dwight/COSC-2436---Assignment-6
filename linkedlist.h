@@ -52,6 +52,17 @@ class LinkedList {
     *********/
     Node *head;
 
+    /****************
+    Getters/Accessors
+    ****************/
+    Node* findInsertLocation(int) const;
+    Node* findTail() const;
+
+    /***************
+    Setters/Mutators
+    ***************/
+    Node* createNode(int, std::string*);
+
 };
 
 #endif //LINKEDLIST_H
