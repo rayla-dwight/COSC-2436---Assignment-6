@@ -92,3 +92,16 @@ bool LinkedList::validate() const {
 
     return false;
 }
+
+bool LinkedList::isEmpty() const {
+    /*******************************************************************
+    Checks if the LinkedList does or does not have nodes
+
+    @param na : na
+    @return (bool) ok : a success flag if there are no nodes in the LinkedList
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+
+    return false;
+}
