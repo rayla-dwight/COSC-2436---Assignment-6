@@ -19,18 +19,18 @@ class LinkedList {
     /************************
     Constructor/Deconstructor
     ************************/
-    LinkedList();
+    explicit LinkedList();
 
     ~LinkedList();
 
     /****************
     Getters/Accessors
     ****************/
-    bool getNode(int, Data*);
-    int getCount();
-    bool exists(int);
-    bool validate();
-    bool isEmpty();
+    bool getNode(int, Data*) const;
+    int getCount() const;
+    bool exists(int) const;
+    bool validate() const;
+    bool isEmpty() const;
 
 
     /***************
