@@ -1,0 +1,8 @@
+#Ignore all
+*
+
+#Unignore only tracked file types
+!*.cpp
+!*.h
+!*.gitignore
+!*.md
