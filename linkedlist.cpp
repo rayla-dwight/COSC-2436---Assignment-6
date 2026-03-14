@@ -105,3 +105,21 @@ bool LinkedList::isEmpty() const {
 
     return false;
 }
+
+/***************
+Setters/Mutators
+***************/
+
+bool LinkedList::addNode(int id, Data* data) {
+    /*******************************************************************
+    Adds a node to the list, returning true if successful
+
+    @param (int) id : the id of the node to write
+    @param (Data*) out : a pointer to a Data struct which contains the node to write
+    @return (bool) ok : a success flag true or false if the operation was successful
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+
+    return false;
+}
