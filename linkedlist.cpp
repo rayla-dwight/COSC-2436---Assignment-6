@@ -147,3 +147,19 @@ void LinkedList::clear() {
     @note sets head to nullptr and deallocates memory
     ******************************************************************/
 }
+
+/***********
+Print Method
+***********/
+
+void LinkedList::print(bool reverse) const {
+    /*******************************************************************
+    Prints the list either forward or reversed based on the passed bool
+
+    @param (bool) reverse : determines the print order, false for forward, true for
+                          in reverse
+    @return na : na
+    @exception na : na
+    @note checks for nullptr errors
+    ******************************************************************/
+}

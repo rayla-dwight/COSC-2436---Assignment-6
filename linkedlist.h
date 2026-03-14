@@ -43,7 +43,7 @@ class LinkedList {
     /************
     Print Methods
     ************/
-    void print(bool = false);
+    void print(bool = false) const;
 
     private:
 
