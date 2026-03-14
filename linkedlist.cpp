@@ -163,3 +163,18 @@ void LinkedList::print(bool reverse) const {
     @note checks for nullptr errors
     ******************************************************************/
 }
+
+/*************
+Helper Methods
+*************/
+
+Data* LinkedList::findInsertLocation(int id) const {
+    /*******************************************************************
+    Finds the location of where to insert a node. Assists in identifying duplicates
+
+    @param (int) id : the id of the node to insert and check for duplicates
+    @return (Data*) : a pointer to the Data struct to insert as a new node
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+******************************************************************/
+}
