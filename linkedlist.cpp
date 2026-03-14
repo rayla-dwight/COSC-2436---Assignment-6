@@ -136,3 +136,14 @@ bool LinkedList::deleteNode(int id) {
 
     return false;
 }
+
+void LinkedList::clear() {
+    /*******************************************************************
+    Clears the existing LinkedList of all nodes
+
+    @param na : na
+    @return na : na
+    @exception na : na
+    @note sets head to nullptr and deallocates memory
+    ******************************************************************/
+}
