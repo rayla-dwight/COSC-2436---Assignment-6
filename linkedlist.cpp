@@ -79,3 +79,16 @@ bool LinkedList::exists(int id) const {
 
     return false;
 }
+
+bool LinkedList::validate() const {
+    /*******************************************************************
+    Checks and validates LinkedList status and contents
+
+    @param na : na
+    @return (bool) ok : a success flag if the entire LinkedList is valid
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+
+    return false;
+}
