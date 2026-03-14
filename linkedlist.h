@@ -47,6 +47,11 @@ class LinkedList {
 
     private:
 
+    /*********
+    Attributes
+    *********/
+    Node *head;
+
 };
 
 #endif //LINKEDLIST_H
