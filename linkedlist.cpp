@@ -38,7 +38,7 @@ LinkedList::~LinkedList() {
 /****************
 Getters/Accessors
 ****************/
-bool LinkedList::getNode(int id, Data* out) {
+bool LinkedList::getNode(int id, Data* out) const {
     /*******************************************************************
     Returns a true or false based on the node exists, and either assigns the values in
     that Node to out by reference or default values if the stack is empty
@@ -54,7 +54,7 @@ bool LinkedList::getNode(int id, Data* out) {
     return false;
 }
 
-int LinkedList::getCount() {
+int LinkedList::getCount() const {
     /*******************************************************************
     Counts the number of nodes present excluding the head
 
@@ -67,7 +67,7 @@ int LinkedList::getCount() {
     return 0;
 }
 
-bool LinkedList::exists(int id) {
+bool LinkedList::exists(int id) const {
     /*******************************************************************
     Returns a true or false based on if the node exists.
 
