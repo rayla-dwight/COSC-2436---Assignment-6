@@ -46,8 +46,20 @@ bool getNode(int id, Data* out) {
     @param (Data*) out : a pointer to a Data struct to write the values
                          of the Data struct at the top of the stack if
                          successful
-    @return (bool) ok : a success flag true or false if there is a
-                        value at the top of the stack
+    @return (bool) ok : a success flag true or false if the passed node id exists
+    @exception na : na
+    @note checks for nullptr error for special handling in functions
+    ******************************************************************/
+}
+
+bool getCount() {
+    /*******************************************************************
+    Returns a true or false based on if the LinkedList has Nodes and counts
+    the number of nodes present.
+
+    @param na : na
+    @return (bool) ok : a success flag true or false if the LinkedList has nodes
+                        or not
     @exception na : na
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
