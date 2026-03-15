@@ -54,20 +54,22 @@ bool LinkedList::getNode(int id, Data* out) const {
     Node* current = head;
     bool found = false;
 
-    //no need to declare current != nullptr, pointers implicitly convert to boolean
-    while (current && !found) {
-        if (current->data.id == id) {
-            out->id = current->data.id;
-            out->data = current->data.data;
-            found = true;
-        } else {
-            current = current->next;
+    if (out != nullptr) {
+        //no need to declare current != nullptr, pointers implicitly convert to boolean
+        while (current && !found) {
+            if (current->data.id == id) {
+                out->id = current->data.id;
+                out->data = current->data.data;
+                found = true;
+            } else {
+                current = current->next;
+            }
         }
-    }
 
-    if (!found) {
-        out->id = -1;
-        out->data = "";
+        if (!found) {
+            out->id = -1;
+            out->data = "";
+        }
     }
 
     return found;
