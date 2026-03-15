@@ -41,7 +41,7 @@ Getters/Accessors
 bool LinkedList::getNode(int id, Data* out) const {
     /*******************************************************************
     Returns a true or false based on the node exists, and either assigns the values in
-    that Node to out by reference or default values if the stack is empty
+    that Node to out by reference or default values if the LinkedList is empty
 
     @param (int) id : the id of the node to get
     @param (Data*) out : a pointer to a Data struct to write the values of the
@@ -75,7 +75,7 @@ bool LinkedList::getNode(int id, Data* out) const {
 
 int LinkedList::getCount() const {
     /*******************************************************************
-    Counts the number of nodes present excluding the head
+    Counts the number of nodes present
 
     @param na : na
     @return (int) count : the number of nodes present
@@ -343,7 +343,7 @@ Node* LinkedList::findInsertLocation(int id) const {
     Finds the location of where to insert a node. Assists in identifying duplicates
 
     @param (int) id : the id of the node to insert and check for duplicates
-    @return (Data*) : a pointer to the node to insert at
+    @return (Node*) : a pointer to the node to insert at
     @exception na : na
     @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
@@ -362,7 +362,7 @@ Node* LinkedList::findTail() const {
     Finds the tail of the LinkedList
 
     @param na : na
-    @return (Data*) : a pointer to the node at the tail
+    @return (Node*) : a pointer to the node at the tail
     @exception na : na
     @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
@@ -382,7 +382,7 @@ Node* LinkedList::createNode(int id, const std::string& str) {
     protects agains pointer mishandling
 
     @param (int) id : the id to write to the new node
-    @param (Data*) out : a pointer to a string to write to the new node
+    @param (string&) out : a pointer to a string to write to the new node
     @return (Node*) : A new node to be added to the LinkedList
     @exception na : na
     @note na
