@@ -188,10 +188,16 @@ Node* LinkedList::findTail() const {
     @param na : na
     @return (Data*) : a pointer to the node at the tail
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note returns nullptr if the LinkedList is empty
     ******************************************************************/
 
-    return nullptr;
+    Node* current = head;
+
+    while (current && current->next) {
+        current = current->next;
+    }
+
+    return current;
 }
 
 Node* LinkedList::createNode(int id, std::string* str) {
