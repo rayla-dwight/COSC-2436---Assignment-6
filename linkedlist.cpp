@@ -307,8 +307,7 @@ void LinkedList::print(bool reverse) const {
     if (!reverse) {
 
         while (current) {
-            std::cout << current->data.id << " : "
-                      << current->data.data << std::endl;
+            std::cout << "    " << current->data.id << " : " << current->data.data << std::endl;
             current = current->next;
         }
 
@@ -319,8 +318,7 @@ void LinkedList::print(bool reverse) const {
         }
 
         while (current) {
-            std::cout << current->data.id << " : "
-                      << current->data.data << std::endl;
+            std::cout << "    " << current->data.id << " : " << current->data.data << std::endl;
             current = current->prev;
         }
 
