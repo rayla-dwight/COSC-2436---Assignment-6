@@ -211,6 +211,7 @@ Node* LinkedList::createNode(int id, std::string* str) {
     newNode->data.id = id;
     newNode->data.data = str;
 
+    // Initializing next and prev to nullptr to prevent compiler garbage insertion
     newNode->next = nullptr;
     newNode->prev = nullptr;
 
