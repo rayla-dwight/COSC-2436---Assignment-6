@@ -138,10 +138,16 @@ bool LinkedList::isEmpty() const {
     @param na : na
     @return (bool) ok : a success flag if there are no nodes in the LinkedList
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note na
     ******************************************************************/
 
-    return false;
+    bool empty = false;
+
+    if (head == nullptr) {
+        empty = true;
+    }
+
+    return empty;
 }
 
 /***************
