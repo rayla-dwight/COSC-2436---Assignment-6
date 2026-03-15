@@ -104,7 +104,18 @@ bool LinkedList::exists(int id) const {
     @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
-    return false;
+    Node* current = head;
+    bool found = false;
+
+    while (current && !found) {
+        if (current->data.id == id) {
+            found = true;
+        } else {
+            current = current->next;
+        }
+    }
+
+    return found;
 }
 
 bool LinkedList::validate() const {
