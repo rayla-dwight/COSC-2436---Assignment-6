@@ -9,7 +9,6 @@
 #define LINKEDLIST_H
 
 #include <iostream>
-#include <stdexcept>
 #include "data.h"
 
 class LinkedList {
