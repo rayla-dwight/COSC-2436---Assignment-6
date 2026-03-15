@@ -178,13 +178,53 @@ bool LinkedList::addNode(int id, std::string* data) {
     Adds a node to the list, returning true if successful
 
     @param (int) id : the id to write to the new node
-    @param (Data*) out : a pointer to a string to write to the new node
+    @param (string*) data : a pointer to a string to write to the new node
     @return (bool) ok : a success flag true or false if the operation was successful
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note validates data before parsing, returns false if a duplicate exists
     ******************************************************************/
 
-    return false;
+    bool added = false;
+    Node* location = nullptr;
+    Node* newNode = nullptr;
+    Node* previous = nullptr;
+
+    if (id > 0 && data != nullptr && *data != "") {
+
+        location = findInsertLocation(id);
+
+        if (location == nullptr || location->data.id != id) {
+
+            newNode = createNode(id, *data);
+
+            if (head == nullptr) {
+                head = newNode;
+            }
+            else if (location == head) {
+                newNode->next = head;
+                head->prev = newNode;
+                head = newNode;
+            }
+            else if (location == nullptr) {
+                previous = findTail();
+                previous->next = newNode;
+                newNode->prev = previous;
+            }
+            else {
+                previous = location->prev;
+
+                newNode->next = location;
+                newNode->prev = previous;
+
+                previous->next = newNode;
+                location->prev = newNode;
+            }
+
+            added = true;
+        }
+    }
+
+    return added;
 }
 
 bool LinkedList::deleteNode(int id) {
