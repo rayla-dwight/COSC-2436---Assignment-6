@@ -194,9 +194,10 @@ Node* LinkedList::findTail() const {
     return nullptr;
 }
 
-Node* LinkedList::createNode(int, std::string *) {
+Node* LinkedList::createNode(int id, std::string* str) {
     /*******************************************************************
-    A helper function for creating new nodes, simplifies addNode method
+    A helper function for creating new nodes, simplifies addNode method and
+    protects agains pointer mishandling
 
     @param (int) id : the id to write to the new node
     @param (Data*) out : a pointer to a string to write to the new node
@@ -205,5 +206,13 @@ Node* LinkedList::createNode(int, std::string *) {
     @note checks for nullptr error for special handling in functions
     ******************************************************************/
 
-    return nullptr;
+    Node* newNode = new Node;
+
+    newNode->data.id = id;
+    newNode->data.data = str;
+
+    newNode->next = nullptr;
+    newNode->prev = nullptr;
+
+    return newNode;
 }
