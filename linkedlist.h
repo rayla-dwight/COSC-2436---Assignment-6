@@ -61,7 +61,7 @@ class LinkedList {
     /***************
     Setters/Mutators
     ***************/
-    Node* createNode(int, std::string*);
+    Node* createNode(int, const std::string&);
 
 };
 

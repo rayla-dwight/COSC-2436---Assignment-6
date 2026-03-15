@@ -369,7 +369,7 @@ Node* LinkedList::findTail() const {
     return current;
 }
 
-Node* LinkedList::createNode(int id, std::string* str) {
+Node* LinkedList::createNode(int id, const std::string& str) {
     /*******************************************************************
     A helper function for creating new nodes, simplifies addNode method and
     protects agains pointer mishandling
