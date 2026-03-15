@@ -299,8 +299,32 @@ void LinkedList::print(bool reverse) const {
                           in reverse
     @return na : na
     @exception na : na
-    @note checks for nullptr errors
+    @note uses while loops because the size of the LinkedList is unbounded
     ******************************************************************/
+
+    Node* current = head;
+
+    if (!reverse) {
+
+        while (current) {
+            std::cout << current->data.id << " : "
+                      << current->data.data << std::endl;
+            current = current->next;
+        }
+
+    } else {
+
+        while (current && current->next) {
+            current = current->next;
+        }
+
+        while (current) {
+            std::cout << current->data.id << " : "
+                      << current->data.data << std::endl;
+            current = current->prev;
+        }
+
+    }
 }
 
 /*************
