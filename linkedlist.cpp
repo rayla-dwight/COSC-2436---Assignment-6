@@ -48,7 +48,7 @@ bool LinkedList::getNode(int id, Data* out) const {
                          node to if successful otherwise the default values
     @return (bool) found : a success flag true or false if the passed node id exists
     @exception na : na
-    @note na
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
     Node* current = head;
@@ -80,10 +80,18 @@ int LinkedList::getCount() const {
     @param na : na
     @return (int) count : the number of nodes present
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
-    return 0;
+    int count = 0;
+    Node* current = head;
+
+    while (current) {
+        count++;
+        current = current->next;
+    }
+
+    return count;
 }
 
 bool LinkedList::exists(int id) const {
@@ -93,7 +101,7 @@ bool LinkedList::exists(int id) const {
     @param (int) id : the id of the node to check for
     @return (bool) ok : a success flag true or false if the passed node exists
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
     return false;
@@ -194,7 +202,7 @@ Node* LinkedList::findInsertLocation(int id) const {
     @param (int) id : the id of the node to insert and check for duplicates
     @return (Data*) : a pointer to the node to insert at
     @exception na : na
-    @note na
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
     Node* current = head;
@@ -213,7 +221,7 @@ Node* LinkedList::findTail() const {
     @param na : na
     @return (Data*) : a pointer to the node at the tail
     @exception na : na
-    @note na
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
     Node* current = head;
