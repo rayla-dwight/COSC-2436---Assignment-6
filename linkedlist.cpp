@@ -194,10 +194,35 @@ bool LinkedList::deleteNode(int id) {
     @param (int) id : the id of the node to delete
     @return (bool) ok : a success flag true or false if the operation was successful
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
-    return false;
+    bool deleted = false;
+    Node* current = head;
+
+    while (current && !deleted) {
+        if (current->data.id == id) {
+            deleted = true;
+
+            if (current->prev == nullptr && current->next == nullptr) {
+                head = nullptr;
+            } else if (current->prev == nullptr) {
+                head = current->next;
+                head->prev = nullptr;
+            } else if (current->next == nullptr) {
+                current->prev->next = nullptr;
+            } else {
+                current->prev->next = current->next;
+                current->next->prev = current->prev;
+            }
+
+            delete current;
+        } else {
+            current = current->next;
+        }
+    }
+
+    return deleted;
 }
 
 void LinkedList::clear() {
