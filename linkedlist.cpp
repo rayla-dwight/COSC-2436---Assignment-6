@@ -232,8 +232,19 @@ void LinkedList::clear() {
     @param na : na
     @return na : na
     @exception na : na
-    @note sets head to nullptr and deallocates memory
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
+
+    Node* current = head;
+    Node* nextNode = nullptr;
+
+    while (current) {
+        nextNode = current->next;
+        delete current;
+        current = nextNode;
+    }
+
+    head = nullptr;
 }
 
 /***********
