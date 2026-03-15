@@ -203,7 +203,7 @@ Node* LinkedList::createNode(int id, std::string* str) {
     @param (Data*) out : a pointer to a string to write to the new node
     @return (Node*) : A new node to be added to the LinkedList
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note na
     ******************************************************************/
 
     Node* newNode = new Node;
