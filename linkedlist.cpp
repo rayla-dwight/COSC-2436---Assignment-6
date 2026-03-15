@@ -175,10 +175,17 @@ Node* LinkedList::findInsertLocation(int id) const {
     @param (int) id : the id of the node to insert and check for duplicates
     @return (Data*) : a pointer to the node to insert at
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note na
     ******************************************************************/
 
-    return nullptr;
+    Node* current = head;
+
+    //no need to declare current != nullptr, pointers implicitly convert to boolean
+    while (current && current->data.id < id) {
+        current = current->next;
+    }
+
+    return current;
 }
 
 Node* LinkedList::findTail() const {
@@ -188,7 +195,7 @@ Node* LinkedList::findTail() const {
     @param na : na
     @return (Data*) : a pointer to the node at the tail
     @exception na : na
-    @note returns nullptr if the LinkedList is empty
+    @note na
     ******************************************************************/
 
     Node* current = head;
