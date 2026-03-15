@@ -125,10 +125,29 @@ bool LinkedList::validate() const {
     @param na : na
     @return (bool) ok : a success flag if the entire LinkedList is valid
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note uses a while loop because the size of the LinkedList is unbounded
     ******************************************************************/
 
-    return false;
+    bool valid = true;
+    Node* current = head;
+
+    if (current && current->prev != nullptr) {
+        valid = false;
+    }
+
+    while (current && valid) {
+        if (current->next) {
+            if (current->next->prev != current) {
+                valid = false;
+            }
+            if (current->data.id >= current->next->data.id) {
+                valid = false;
+            }
+        }
+        current = current->next;
+    }
+
+    return valid;
 }
 
 bool LinkedList::isEmpty() const {
