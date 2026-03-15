@@ -46,12 +46,31 @@ bool LinkedList::getNode(int id, Data* out) const {
     @param (int) id : the id of the node to get
     @param (Data*) out : a pointer to a Data struct to write the values of the
                          node to if successful otherwise the default values
-    @return (bool) ok : a success flag true or false if the passed node id exists
+    @return (bool) found : a success flag true or false if the passed node id exists
     @exception na : na
-    @note checks for nullptr error for special handling in functions
+    @note na
     ******************************************************************/
 
-    return false;
+    Node* current = head;
+    bool found = false;
+
+    //no need to declare current != nullptr, pointers implicitly convert to boolean
+    while (current && !found) {
+        if (current->data.id == id) {
+            out->id = current->data.id;
+            out->data = current->data.data;
+            found = true;
+        } else {
+            current = current->next;
+        }
+    }
+
+    if (!found) {
+        out->id = -1;
+        out->data = "";
+    }
+
+    return found;
 }
 
 int LinkedList::getCount() const {
@@ -180,7 +199,6 @@ Node* LinkedList::findInsertLocation(int id) const {
 
     Node* current = head;
 
-    //no need to declare current != nullptr, pointers implicitly convert to boolean
     while (current && current->data.id < id) {
         current = current->next;
     }
